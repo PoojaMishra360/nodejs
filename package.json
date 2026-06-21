@@ -1,0 +1,25 @@
+{
+  "name": "nodejs",
+  "version": "1.0.0",
+  "description": "Node js tutorial in hindi",
+  "homepage": "https://github.com/PoojaMishra360/nodejs#readme",
+  "bugs": {
+    "url": "https://github.com/PoojaMishra360/nodejs/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PoojaMishra360/nodejs.git"
+  },
+  "license": "ISC",
+  "author": "Pooja Mishra",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
